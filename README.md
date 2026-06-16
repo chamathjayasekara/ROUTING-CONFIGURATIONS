@@ -1,6 +1,6 @@
-# Cisco Packet Tracer: Static & Dynamic Routing[cite: 2]
+# Cisco Packet Tracer: Static & Dynamic Routing
 
-A simple networking project implementing Basic Router Configurations, Static Routing, RIPv2, and EIGRP 100 using Cisco Packet Tracer[cite: 2].
+A simple networking project implementing Basic Router Configurations, Static Routing, RIPv2, and EIGRP 100 using Cisco Packet Tracer.
 
 ## 📌 Network Subnets
 - **Computing LAN:** 192.168.1.0/24
